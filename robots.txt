@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://IntelligenterHightech.github.io/sitemap.xml

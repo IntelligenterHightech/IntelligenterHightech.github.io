@@ -1,0 +1,21 @@
+{
+  "name": "Intelligenter Hightech-Roboter Optimus",
+  "short_name": "Optimus",
+  "lang": "de",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#08090b",
+  "theme_color": "#08090b",
+  "icons": [
+    {
+      "src": "assets/images/logo-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/images/logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
